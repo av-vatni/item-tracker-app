@@ -1,0 +1,28 @@
+{
+  "name": "aws-dynamodb-crud-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "dev:ensure": "node src/utils/ensureTable.js && nodemon src/server.js",
+    "start": "node src/server.js",
+    "db:ensure": "node src/utils/ensureTable.js",
+    "db:delete": "node src/utils/deleteTable.js",
+    "lint": "echo 'No linter configured'"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.654.0",
+    "@aws-sdk/lib-dynamodb": "^3.654.0",
+    "detect-port": "^1.6.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
+
